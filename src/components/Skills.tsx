@@ -10,23 +10,23 @@ interface Skill {
 const Skills: React.FC = () => {
   const skills: Skill[] = [
     // Frontend
-    { name: 'Windows Server (2008 / 2012 / 2016 / 2019)', level: 90, category: 'Frontend' },
-    { name: 'Windows 10 / 11 Enterprise', level: 88, category: 'Frontend' },
-    { name: 'Linux (Red Hat / Ubuntu / Fedora)', level: 80, category: 'Frontend' },
-    { name: 'AWS', level: 85, category: 'Frontend' },
-    { name: 'Azure', level: 80, category: 'Frontend' },
+    { name: 'Windows Server (2008 / 2012 / 2016 / 2019)', level: 90, category: 'Operating Systems & Servers' },
+    { name: 'Windows 10 / 11 Enterprise', level: 88, category: 'Operating Systems & Servers' },
+    { name: 'Linux (Red Hat / Ubuntu / Fedora)', level: 80, category: 'Operating Systems & Servers' },
+    { name: 'AWS', level: 85, category: 'Operating Systems & Servers' },
+    { name: 'Azure', level: 80, category: 'Operating Systems & Servers' },
     
     // Backend
-    { name: 'Active Directory (AD DS)', level: 95, category: 'Backend' },
-    { name: 'Microsoft 365 & Intune', level: 85, category: 'Backend' },
+    { name: 'Active Directory (AD DS)', level: 95, category: 'Directory Services & Identity' },
+    { name: 'Microsoft 365 & Intune', level: 85, category: 'Directory Services & Identity' },
     
     // Database
-    { name: 'TCP/IP & IP Addressing', level: 88, category: 'Database' },
-    { name: 'DNS & DHCP', level: 80, category: 'Database' },
+    { name: 'TCP/IP & IP Addressing', level: 88, category: 'Networking & Core Services' },
+    { name: 'DNS & DHCP', level: 80, category: 'Networking & Core Services' },
     
     // Platforms
-    { name: 'VMware vSphere / ESXi', level: 85, category: 'CMS' },
-    { name: 'Hyper-V & VM Templates', level: 80, category: 'CMS' },
+    { name: 'VMware vSphere / ESXi', level: 85, category: 'Virtualization & Cloud' },
+    { name: 'Hyper-V & VM Templates', level: 80, category: 'Virtualization & Cloud' },
   ];
 
   const categories = [
