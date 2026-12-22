@@ -7,13 +7,13 @@ const Experience: React.FC = () => {
       title: 'IT Enginner',
       company: 'TATA CONSUTANCY SERVICES',
       period: '2021 - 2025',
-      location: 'Hybrid',
-      description: 'Developed custom WordPress themes and e-commerce solutions. Built RESTful APIs and integrated third-party services for various client projects.',
-      technologies: ['PHP', 'WordPress', 'JavaScript', 'MySQL', 'Shopify'],
+      location: 'WFO',
+      description: 'Managed enterprise IT operations and day-to-day technical support across Windows environments. Handled incident resolution, user access administration, and shift-based service requests while maintaining high system availability and SLA compliance.',
+      technologies: ['Windows Server', 'Active Directory', 'TCP/IP • DNS & DHCP', 'M365 Admin', 'ITSM'],
       achievements: [
-        'Delivered 25+ client projects',
-        'Reduced development time by 30%',
-        'Maintained 99.9% uptime'
+        'Resolved 99%+ of assigned incidents and service requests within SLA timelines',
+        'Reduced recurring ticket volume by 30% through proactive troubleshooting and root-cause documentation',
+        'Maintained 99.9% operational uptime across supported client environments'
       ]
     }
   ];
