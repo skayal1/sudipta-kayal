@@ -7,21 +7,21 @@ const projects = [
     description: 'Full-featured online store with payment integration',
     tech: ['CMS', 'Hostinger', 'MySql'],
     icon: Globe,
-    link: 'https://collegestreetbook.in'
+    link: 'https://collegestreetbook.com'
   },
   {
-    title: 'E-Learning(LMS) - Live Project',
-    description: 'LMS with learning & MockTest',
+    title: 'E-commerce Platform - Live Project',
+    description: 'Full-featured online store with payment integration',
     tech: ['PHP', 'MySQL', 'Bootstrap'],
     icon: Globe,
-    link: 'https://nightingalepsc.in/'
+    link: 'https://mohhar.in/'
   },
   {
-    title: 'TaskTuner',
-    description: 'Day-to-day unitility application(To-Do, Calculator,Converter',
+    title: 'Exam-Image',
+    description: 'Image Processing Portal',
     tech: ['React Native', 'Rapid API', 'Async Storage'],
     icon: Database,
-    link: 'https://tasktuner.en.uptodown.com/android'
+    link: 'https://exam-image.vercel.app'
   },
   {
     title: 'File Sharing',
