@@ -13,7 +13,6 @@ const Skills: React.FC = () => {
     { name: 'Windows Server (2008 / 2012 / 2016 / 2019)', level: 90, category: 'Operating Systems & Servers' },
     { name: 'Windows 10 / 11 Enterprise', level: 88, category: 'Operating Systems & Servers' },
     { name: 'Linux (Red Hat / Ubuntu / Fedora)', level: 80, category: 'Operating Systems & Servers' },
-    { name: 'AWS', level: 85, category: 'Operating Systems & Servers' },
     { name: 'Azure', level: 80, category: 'Operating Systems & Servers' },
     
     // Backend
@@ -27,6 +26,10 @@ const Skills: React.FC = () => {
     // Platforms
     { name: 'VMware vSphere / ESXi', level: 85, category: 'Virtualization & Cloud' },
     { name: 'Hyper-V & VM Templates', level: 80, category: 'Virtualization & Cloud' },
+
+     // Platforms
+    { name: 'SCCM / MECM', level: 85, category: 'Endpoint & ITSM Tools' },
+    { name: 'ServiceNow / ITSM', level: 80, category: 'Endpoint & ITSM Tools' },
   ];
 
   const categories = [
