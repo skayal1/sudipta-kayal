@@ -16,20 +16,6 @@ const Experience: React.FC = () => {
         'Maintained 99.9% operational uptime across supported client environments'
       ]
     }
-
-    {
-      title: 'System Enginner',
-      company: 'TEAM COMPUTERS',
-      period: '2026 - PRESENT',
-      location: 'WFO',
-      description: 'Deliver L-2 enterprise infrastructure support and day-to-day incident resolution across Windows environments. Manage Active Directory user access, troubleshoot core TCP/IP networking issues, and coordinate with server teams on endpoint compliance, patching, and continuous shift operations.',
-      technologies: ['Windows Server', 'Active Directory (AD DS)', 'TCP/IP • DNS & DHCP', 'M365 Admin', 'Windows 10/11 Enterprise'],
-      achievements: [
-        'Resolved 99%+ of L-2 desktop, access, and connectivity incidents within SLA timelines',
-        'Streamlined user onboarding, account lockouts, and OU-based troubleshooting across distributed client users',
-        'Maintained 99.9% operational uptime across supported client environments'
-      ]
-    }
   ];
 
   return (
