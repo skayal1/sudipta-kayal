@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
 
           {/* Call to Action Buttons */}
           <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
-            <a href="https://drive.google.com/file/d/1EMNtxDPolWlyOB8BqNDK_u_Yi-ezWi65/view?usp=sharing
+            <a href="https://drive.google.com/file/d/1xOzYls1aP9RwzdPsbiUBUQh2LHWsKPxi/view?usp=sharing
 "><button className="group px-10 py-4 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-full font-semibold transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25 flex items-center space-x-3">
               <Download size={22} />
               <span>Download CV</span>
