@@ -10,30 +10,31 @@ interface Skill {
 const Skills: React.FC = () => {
   const skills: Skill[] = [
     // Frontend
-    { name: 'React', level: 90, category: 'Frontend' },
-    { name: 'JavaScript', level: 88, category: 'Frontend' },
-    { name: 'HTML/CSS', level: 92, category: 'Frontend' },
-    { name: 'Tailwind CSS', level: 85, category: 'Frontend' },
-    { name: 'Bootstrap', level: 80, category: 'Frontend' },
+    { name: 'Windows Server (2008 / 2012 / 2016 / 2019)', level: 90, category: 'Frontend' },
+    { name: 'Windows 10 / 11 Enterprise', level: 88, category: 'Frontend' },
+    { name: 'Linux (Red Hat / Ubuntu / Fedora)', level: 80, category: 'Frontend' },
+    { name: 'AWS', level: 85, category: 'Frontend' },
+    { name: 'Azure', level: 80, category: 'Frontend' },
     
     // Backend
-    { name: 'Python', level: 85, category: 'Backend' },
-    { name: 'PHP', level: 82, category: 'Backend' },
+    { name: 'Active Directory (AD DS)', level: 95, category: 'Backend' },
+    { name: 'Microsoft 365 & Intune', level: 85, category: 'Backend' },
     
     // Database
-    { name: 'SQL', level: 88, category: 'Database' },
-    { name: 'FirebaseDB', level: 80, category: 'Database' },
+    { name: 'TCP/IP & IP Addressing', level: 88, category: 'Database' },
+    { name: 'DNS & DHCP', level: 80, category: 'Database' },
     
     // Platforms
-    { name: 'WordPress', level: 85, category: 'CMS' },
+    { name: 'VMware vSphere / ESXi', level: 85, category: 'CMS' },
+    { name: 'Hyper-V & VM Templates', level: 80, category: 'CMS' },
   ];
 
   const categories = [
-    { name: 'Frontend', icon: Globe, color: 'blue' },
-    { name: 'Backend', icon: Server, color: 'purple' },
-    { name: 'Database', icon: Database, color: 'green' },
-    { name: 'CMS', icon: Code, color: 'orange' },
-    { name: 'E-commerce', icon: Smartphone, color: 'pink' },
+    { name: 'Operating Systems & Servers', icon: Globe, color: 'blue' },
+    { name: 'Directory Services & Identity', icon: Server, color: 'purple' },
+    { name: 'Networking & Core Services', icon: Database, color: 'green' },
+    { name: 'Virtualization & Cloud', icon: Code, color: 'orange' },
+    { name: 'Endpoint & ITSM Tools', icon: Smartphone, color: 'pink' },
   ];
 
   const getColorClasses = (color: string) => {
@@ -85,7 +86,7 @@ const Skills: React.FC = () => {
             Technical <span className="bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent">Skills</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Expertise across the full technology stack with hands-on experience in modern frameworks and tools
+            Expertise across IT infrastructure, server administration, and virtualization with hands-on experience in enterprise tools
           </p>
         </div>
 
