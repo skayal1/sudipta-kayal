@@ -33,7 +33,7 @@ const Hero: React.FC = () => {
               Sudipta Kayal
             </span>
             <br />
-            <span className="text-white">IT Professional</span>
+            <span className="text-white">System Engineer</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
