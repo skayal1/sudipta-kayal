@@ -39,7 +39,7 @@ const Hero: React.FC = () => {
           <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
            Hi ! I'm Sudipta. . . MCA Graduate specializing in modern web technologies
             <br />
-            <span className="text-blue-400 font-semibold">React • Python • PHP • MongoDB</span>
+            <span className="text-blue-400 font-semibold">M365 • Entra_ID • Azure • Linux</span>
           </p>
 
           {/* Call to Action Buttons */}
@@ -51,7 +51,7 @@ const Hero: React.FC = () => {
             </button></a>
             <a href="tel:6296285182"><button className="group px-10 py-4 border-2 border-blue-400 text-blue-400 rounded-full font-semibold transition-all duration-300 hover:bg-blue-400 hover:text-white flex items-center space-x-3">
               <PhoneCall size={22} />
-              <span>Call For New Project</span>
+              <span>Call</span>
             </button></a>
           </div>
 
