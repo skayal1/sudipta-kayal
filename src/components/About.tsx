@@ -70,21 +70,23 @@ const About: React.FC = () => {
               <div className="space-y-4 text-gray-300 leading-relaxed">
                 <p>
                   With a strong foundation in computer science through my MCA and B.Sc degrees, 
-                  I've developed expertise across the full technology stack. My journey spans 
-                  from crafting responsive user interfaces to designing robust backend systems.
+                  I've developed practical expertise across IT infrastructure and enterprise support.
+                  My journey spans from resolving day-to-day endpoint and user access issues to 
+                  configuring and managing core server and network environments.
                 </p>
                 
                 <p>
-                  I specialize in modern web technologies including React for dynamic frontends, 
-                  Python and PHP for server-side development, and both SQL and NoSQL databases 
-                  for data management. My experience extends to popular platforms like WordPress 
-                  and Shopify, enabling me to deliver comprehensive solutions.
+                 I specialize in Windows Server administration (2008, 2012, 2016, 2019), Active Directory management
+                  (domains, OUs, and Group Policy), and core networking services including TCP/IP, DNS, DHCP, and IIS. 
+                  My hands-on experience extends to virtualization platforms like VMware vSphere/ESXi and Hyper-V—covering
+                  virtual machine provisioning, templates, and troubleshooting—alongside Linux fundamentals and AWS cloud basics
                 </p>
                 
                 <p>
-                  What drives me is the continuous evolution of technology and the opportunity 
-                  to create impactful digital experiences. I'm always exploring new frameworks, 
-                  tools, and methodologies to stay at the forefront of web development.
+                  What drives me is the continuous evolution of infrastructure technology and the
+                  opportunity to keep critical systems reliable, secure, and running smoothly. 
+                  I'm always building my skills through hands-on labs, certifications, and new administration tools 
+                  to stay effective in modern IT operations and 24×7 support environments.
                 </p>
               </div>
 
